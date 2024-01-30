@@ -5,5 +5,5 @@ export PYBUILD_NAME=enum4linux-ng
 %:
 	dh $@ --buildsystem=pybuild
 override_dh_autoreconf_clean:
-override_dh_clean:
+#override_dh_clean:
 override_dh_auto_clean:
