@@ -1,13 +1,12 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Source: https://github.com/cddmp/enum4linux-ng
 Upstream-Name: enum4linux-ng
-Upstream-Contact: <preferred name and address to reach the upstream project>
+Upstream-Contact: Martin Weißbach
 
 Files:
  *
 Copyright:
- <years> <put author's name and email here>
- <years> <likewise for another author>
+ 2020-2024 Martin Weißbach
 License: GPL-3.0+
 
 Files:
@@ -32,4 +31,3 @@ License: GPL-3.0+
 Comment:
  On Debian systems, the complete text of the GNU General
  Public License version 3 can be found in "/usr/share/common-licenses/GPL-3".
-
