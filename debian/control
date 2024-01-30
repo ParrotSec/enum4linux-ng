@@ -28,4 +28,3 @@ Description: Next generation version of enum4linux
  aimed for security professionals and CTF players.
  The tool is mainly a wrapper around the Samba tools
  nmblookup, net, rpcclient and smbclient
-
