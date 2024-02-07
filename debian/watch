@@ -1,0 +1,2 @@
+version=4
+https://github.com/cddmp/enum4linux-ng/tags .*/v(\d.+)\.tar\.gz
