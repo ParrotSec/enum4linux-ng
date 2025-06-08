@@ -17,6 +17,8 @@ Homepage: https://github.com/cddmp/enum4linux-ng
 Package: enum4linux-ng
 Architecture: all
 Depends:
+ samba,
+ smbclient,
  ${python3:Depends},
  ${misc:Depends},
 Description: Next generation version of enum4linux
