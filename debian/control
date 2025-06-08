@@ -19,8 +19,6 @@ Architecture: all
 Depends:
  ${python3:Depends},
  ${misc:Depends},
-Suggests:
- python-enum4linux-ng-doc,
 Description: Next generation version of enum4linux
  A rewrite of Mark Lowe's (former Portcullis Labs now
  Cisco CX Security Labs) enum4linux.pl, a tool for
