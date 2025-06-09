@@ -1,3 +1,10 @@
+enum4linux-ng (1.3.4-0parrot2) lory-updates; urgency=medium
+
+  * Add missing dependencies "samba" and "smbclient"
+  * Remove nonexistent suggested package "python-enum4linux-ng-doc"
+
+ -- Maysec <155771205+MaycoSec@users.noreply.github.com>  Sun, 08 Jun 2025 16:21:01 -0400
+
 enum4linux-ng (1.3.4-0parrot1) lory-updates; urgency=medium
 
   * New upstream version 1.3.4
