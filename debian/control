@@ -1,7 +1,8 @@
 Source: enum4linux-ng
 Section: devel
 Priority: optional
-Maintainer: Nong Hoang Tu <dmknght@parrotsec.org>
+Maintainer: Parrot Team <team@parrotsec.org>
+Uploaders: Maysec <maycon.cmoreira@protonmail.com>
 Rules-Requires-Root: no
 Build-Depends:
  debhelper-compat (= 13),
