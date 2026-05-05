@@ -25,6 +25,7 @@ I made it for educational purposes for myself and to overcome issues with enum4l
 
 ## Differences
 Some things are implemented differently compared to the original enum4linux. These are the important differences:
+- group members are not enumerated by default, this can be enabled with ````-Gm````
 - RID cycling is not part of the default enumeration (```-A```) but can be enabled with ```-R```
 - RID cycling can be achieved faster, by grouping multiple SID lookups in the same rpcclient call
 - parameter naming is slightly different (e.g. ```-A``` instead of ```-a```)
@@ -38,6 +39,8 @@ In addition, I'd like to thank and give credit to:
 - Craig 'Wh1t3Fox' West for his fork of 'polenum' (https://github.com/Wh1t3Fox/polenum)
 
 It was lots of fun reading your code! :)
+
+Last but not least, I’d like to thank the various people who contributed code, reported issues, and provided helpful suggestions on how to improve the tool.
 
 ## Legal note
 If you use the tool: Don't use it for illegal purposes.
@@ -107,7 +110,7 @@ options:
   -w DOMAIN          Specify workgroup/domain manually (usually found automatically)
   -u USER            Specify username to use (default "")
   -p PW              Specify password to use (default "")
-  -K TICKET_FILE     Try to authenticate with Kerberos, only useful in Active Directory environment
+  -K TICKET_FILE     Try to authenticate with Kerberos, only useful in Active Directory environment (Note: DNS must be setup correctly for this option to work)
   -H NTHASH          Try to authenticate with hash
   --local-auth       Authenticate locally to target
   -d                 Get detailed information for users and groups, applies to -U, -G and -R
